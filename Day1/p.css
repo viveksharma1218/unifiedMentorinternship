@@ -1,0 +1,41 @@
+body{
+  padding: 50px 20px;
+}
+h1{
+  color:blueviolet;
+}
+.title{
+  text-align: center;
+}
+h2{
+  color:yellowgreen;
+}
+h3{
+  color:steelblue;
+}
+h4{
+  color:violet;
+}
+h5{
+  color:turquoise
+}
+h6{
+  color:thistle
+}
+p{
+  font-size: 20px;
+}
+.preEx{
+      font-family:serif; 
+      font-size: 20px;  
+}
+.tagRef{
+  color:red;
+}
+.Ex{
+  display: flex;
+  gap:100px;
+}
+.red{
+  color:red;
+}
